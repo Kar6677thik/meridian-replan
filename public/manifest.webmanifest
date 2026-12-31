@@ -1,0 +1,9 @@
+{
+  "name": "Meridian",
+  "short_name": "Meridian",
+  "description": "Repair a hackathon plan in its last 90 minutes, offline",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

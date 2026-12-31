@@ -1,0 +1,23 @@
+[project]
+name = "meridian-oracle"
+version = "0.0.0"
+description = "Independent CP-SAT check of the repair search. Runs in tests and experiments only and never ships."
+requires-python = "==3.12.*"
+dependencies = ["ortools==9.15.6755"]
+
+[dependency-groups]
+dev = ["mypy==2.5.0", "ruff==0.17.8"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["ANN", "B", "E", "F", "I", "PL", "RUF", "SIM", "UP", "W"]
+
+[tool.mypy]
+strict = true
+files = ["meridian_oracle", "tests"]

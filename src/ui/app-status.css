@@ -1,0 +1,20 @@
+.app-status,
+.unsaved-plan {
+  max-width: 64rem;
+  margin: 1rem auto;
+  padding: 0 1rem;
+  overflow-wrap: anywhere;
+}
+
+.app-status {
+  font-size: 0.875rem;
+}
+
+.app-status p {
+  margin: 0.25rem 0;
+}
+
+.unsaved-plan {
+  box-sizing: border-box;
+  border: 2px solid;
+}

@@ -1,0 +1,115 @@
+{
+  "format": "meridian-plan",
+  "schemaVersion": 1,
+  "plan": {
+    "id": "no-slack",
+    "revision": 4,
+    "now": 1000,
+    "deadline": 1060,
+    "resources": [
+      {
+        "id": "r1",
+        "name": "Maya",
+        "blocked": []
+      },
+      {
+        "id": "r2",
+        "name": "Arjun",
+        "blocked": []
+      },
+      {
+        "id": "r3",
+        "name": "Main stage",
+        "blocked": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Fix login",
+        "durationMinutes": 45,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 985,
+          "bundleId": "b1"
+        },
+        "status": "running"
+      },
+      {
+        "id": "t2",
+        "title": "Record demo",
+        "durationMinutes": 20,
+        "predecessorIds": [
+          "t1"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r3"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 1020,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      },
+      {
+        "id": "t3",
+        "title": "Sound check",
+        "durationMinutes": 20,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r3"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 1040,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      },
+      {
+        "id": "t4",
+        "title": "Write submission",
+        "durationMinutes": 30,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r2"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 1010,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      }
+    ]
+  }
+}

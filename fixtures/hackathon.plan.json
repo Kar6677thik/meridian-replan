@@ -1,0 +1,151 @@
+{
+  "format": "meridian-plan",
+  "schemaVersion": 1,
+  "plan": {
+    "id": "hackathon-demo",
+    "revision": 0,
+    "now": 990,
+    "deadline": 1080,
+    "resources": [
+      {
+        "id": "r1",
+        "name": "Maya",
+        "blocked": []
+      },
+      {
+        "id": "r2",
+        "name": "Arjun",
+        "blocked": []
+      },
+      {
+        "id": "r3",
+        "name": "Lena",
+        "blocked": []
+      },
+      {
+        "id": "r4",
+        "name": "Main stage",
+        "blocked": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t01",
+        "title": "Fix login",
+        "durationMinutes": 25,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": null,
+        "status": "planned"
+      },
+      {
+        "id": "t02",
+        "title": "Seed demo data",
+        "durationMinutes": 15,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r2"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": null,
+        "status": "planned"
+      },
+      {
+        "id": "t03",
+        "title": "Polish results page",
+        "durationMinutes": 30,
+        "predecessorIds": [
+          "t01"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": null,
+        "status": "planned"
+      },
+      {
+        "id": "t04",
+        "title": "Record backup video",
+        "durationMinutes": 20,
+        "predecessorIds": [
+          "t02",
+          "t03"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r3"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": null,
+        "status": "planned"
+      },
+      {
+        "id": "t05",
+        "title": "Write submission",
+        "durationMinutes": 20,
+        "predecessorIds": [
+          "t02"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r2"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": null,
+        "status": "planned"
+      },
+      {
+        "id": "t06",
+        "title": "Rehearse pitch",
+        "durationMinutes": 15,
+        "predecessorIds": [
+          "t04"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r4"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": null,
+        "status": "planned"
+      }
+    ]
+  }
+}

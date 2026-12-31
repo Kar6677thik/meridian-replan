@@ -1,0 +1,11 @@
+{
+  // The adapters and the UI run in a browser, so they see DOM types but no Node types.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"],
+    "jsx": "react-jsx"
+  },
+  "include": ["src/storage", "src/ui", "src/offline", "src/worker"],
+  "exclude": ["src/offline/service-worker.ts"]
+}

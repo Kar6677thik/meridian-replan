@@ -1,0 +1,8 @@
+{
+  // A service worker has neither a page nor Node, and its types clash with those of a page.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "WebWorker"]
+  },
+  "include": ["src/offline/service-worker.ts"]
+}

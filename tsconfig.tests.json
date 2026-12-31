@@ -1,0 +1,9 @@
+{
+  // Tests run in Node and send some callbacks to a browser page, so they see both sets of types.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"]
+  },
+  "include": ["tests", "experiments", "analysis", "vite.config.ts", "playwright.config.ts"]
+}

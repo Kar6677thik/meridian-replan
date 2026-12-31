@@ -1,0 +1,209 @@
+{
+  "definition": {
+    "cases": 1000,
+    "isFullExperiment": true,
+    "seeds": {
+      "master": 20261228,
+      "warmUp": 9000000,
+      "cpSat": 1
+    },
+    "budgets": {
+      "searchExpansions": 50000,
+      "enumerationCandidates": 2000000,
+      "cpSat": {
+        "deterministicTimePerTier": 60,
+        "wallSecondsPerTier": 300,
+        "workers": 1,
+        "seed": 1
+      }
+    },
+    "timing": {
+      "repetitions": 3,
+      "warmUp": {
+        "seed": 9000000,
+        "cases": 60,
+        "expansions": 5000
+      }
+    }
+  },
+  "source": {
+    "commit": null,
+    "note": "The repository had no commit at the time. `sha256` is the hash of `files` as compact JSON.",
+    "sha256": "06902e51ec20546a95e4b832d122515cba23d9db5c392e7b743008db125906b2",
+    "files": {
+      "experiments/answers.ts": "d2a39d9823daf41529f942bc7f0a878cde7714b4b4072ba18205d402f72ffb99",
+      "experiments/cases.ts": "8924f796b8036636f5cd910161139427f4d7d71ed42799e9f4a195bcf03c65dc",
+      "experiments/clock.ts": "088bba8ddc6b30c214f05932c2404d6d74b7f17415ae837ec6f8207fb91fdd1e",
+      "experiments/definition.ts": "7eea3a639e3beb59c8a4dd2383167ebeddfca4d1f54e2a4ff0acb4931599bc2d",
+      "experiments/json.ts": "7e23a4638ab0696d4c2e750ec550ee77317b0eca38a9e28827eba64b03971610",
+      "experiments/judge.ts": "8dc251a59eab89080d81774ed303a9383dabfd8a7ecb03c24b9f4c8ab43f3d30",
+      "experiments/manifest.ts": "5b5a9ce6b313aff00fcece4844baf8a8c089d9643c921979f918d992d1cfbc26",
+      "experiments/oracle.ts": "4b39c6befb510ab61f5e80abf6e2745d2e217d45c9500b40722dff2b0fce7cb0",
+      "experiments/raw.ts": "35d34d6dc8f827f869d0608f90f21542cbf44387bb6083024f10fa204ccec633",
+      "experiments/run.ts": "7ec751a28e0d5328ce262800e04b38f8877324798e3a5cd80c4c35f7fe633edd",
+      "experiments/self-check.ts": "c67b668cb042b8a25104530e2db1a208d054d62e69af2a87659d4d35366d022e",
+      "experiments/smoke.ts": "3dd118966e557387a8d2e53c0dc7fd138cc021042322850e66105570f3a16120",
+      "oracle/meridian_oracle/__init__.py": "e16a858b5080f1ea89cb8e076d70c22f607e477efa2016f38d1d6d3090599c0c",
+      "oracle/meridian_oracle/__main__.py": "82f0536d2a363df63649b461f18af2bfae467bb111d1c39d686c94762cd40476",
+      "oracle/meridian_oracle/plan.py": "0ec33e3abc0d956af9ac12400819aadb4b83dd66ff84f455c6034444256cce78",
+      "oracle/meridian_oracle/solve.py": "6a5ac5fd3852ee5aa6a30d578cf6880ec109d78dd1253db90eeb1ad195e7fa66",
+      "oracle/pyproject.toml": "0f2f00756a0c618744ff69f8ab44a1506b46f4efc1b93e493c59aa40583340b0",
+      "oracle/uv.lock": "ece584cc09a4996665e6caa5b3a4d2a9b73d7404ec5d7ab3ac71bca10dff8215",
+      "package-lock.json": "12ea6be708c4ddc4bad8745ff1c04c97e802d31949f17b04b35a1f01af82a218",
+      "src/domain/bounds.ts": "030beeb82b412d61d063cf481515d2475a5c66916cc6a84d1f7a555629ed6f37",
+      "src/domain/check-schedule.ts": "2e398f33bdc5ddc68feb02d5da9df68515e83a726cca836d2b0cff3caa2766e3",
+      "src/domain/critical-path.ts": "1bbd98522147872a2cffcebb15adecd8c7811429cce7fe908cabf2921a0e7aae",
+      "src/domain/delay.ts": "b8678c023ce6f23577c095c5f414ae9eb1cf321750fc7e27ce21c6d9afa18ceb",
+      "src/domain/explain.ts": "e43e545afa984d8b8b028e2f79015e004e72886d024a568a95493edb7f20129d",
+      "src/domain/greedy.ts": "616c5d06fce1daf0497d701f7750ace6016e6957e39b85955725da3a37a580c4",
+      "src/domain/objective.ts": "5314cd13e6345aa3f9978042b87e80e5cb9619ffb13c2af3b4948fa44ba31dd8",
+      "src/domain/paste.ts": "529e520c0e1a6c06b5dc99e9dd746f4a44ce33680b42c70007fd9c8ac6fa59a9",
+      "src/domain/plan.ts": "82904c2c290ff24dd8e18d874209c68b67f1b93bb2a215827c49634f77ccc5b5",
+      "src/domain/proposal.ts": "ec0bc022ed018df61e52471f0ca6a26b99ce587726914d86ede4b0a64ae83f2d",
+      "src/domain/schedule.ts": "09a4aab77c6060e11bc66450fc9d111dc3c5652b149083516af0f5c10896194f",
+      "src/domain/search.ts": "7ed1103257471a1bead503bceb3467dc7393ad518ffa33c9d9bfb347a45d5460",
+      "src/domain/snapshot.ts": "3cfd92f3a8e43ff560a3f982c70fec383cd8d1113e62f500a1779caa00941e03",
+      "src/domain/validate.ts": "8678fdb088404b4a70c37bbef2ac59648b20a1ce63c348363b717fc9c75295e7",
+      "tests/oracle.ts": "1b5b0d06efbcd673c525e3f652347834d7726acfb832bc464834bb9cf6bba8b3",
+      "tests/random-plans.ts": "bb2013fc480adf4b1f06006cfdbea8ab57461dfcfac761f4f1d7f52d0da2d851",
+      "tests/support.ts": "4377ee4473c196e7ff097def05fc98376d55fdef0610bb7d09ab3ef4dab7ca3f"
+    }
+  },
+  "hardware": {
+    "cpu": "AMD EPYC",
+    "logicalCpus": 4,
+    "memoryMiB": 7964,
+    "note": "A virtual machine shared with other work. Its clock is only fine-grained on CPU 0, as clockByCpu shows, so every step was pinned to it."
+  },
+  "software": {
+    "system": "Debian GNU/Linux 13 (trixie), kernel 6.18.60-instabox, x64",
+    "node": "22.23.3",
+    "python": "3.12.15",
+    "ortools": "9.15.6755"
+  },
+  "invocations": [
+    {
+      "command": "taskset -c 0 node experiments/run.ts --run 2026-12-29-cases-1000 --step cases --note \"A virtual machine shared with other work. Its clock is only fine-grained on CPU 0, as clockByCpu shows, so every step was pinned to it.\"",
+      "startedAt": "2026-12-29T13:24:09.413Z",
+      "endedAt": "2026-12-29T13:24:14.290Z",
+      "added": 1000,
+      "remaining": 0,
+      "error": null,
+      "details": {
+        "allowedCpus": "0",
+        "clockByCpu": {
+          "0": {
+            "reads": 18909854,
+            "smallestStepMicroseconds": 0.04,
+            "medianStepMicroseconds": 0.05,
+            "largestStepMicroseconds": 3267.662,
+            "backwardSteps": 0
+          },
+          "1": {
+            "reads": 25392890,
+            "smallestStepMicroseconds": 3999.999,
+            "medianStepMicroseconds": 4000,
+            "largestStepMicroseconds": 315999.995,
+            "backwardSteps": 0
+          },
+          "2": {
+            "reads": 25692155,
+            "smallestStepMicroseconds": 4000,
+            "medianStepMicroseconds": 20000,
+            "largestStepMicroseconds": 99999.998,
+            "backwardSteps": 0
+          },
+          "3": {
+            "reads": 25370311,
+            "smallestStepMicroseconds": 4000,
+            "medianStepMicroseconds": 19999.999,
+            "largestStepMicroseconds": 79999.999,
+            "backwardSteps": 0
+          }
+        }
+      }
+    },
+    {
+      "command": "taskset -c 0 node experiments/run.ts --run 2026-12-29-cases-1000 --step solve --minutes 7",
+      "startedAt": "2026-12-29T13:24:14.474Z",
+      "endedAt": "2026-12-29T13:26:08.384Z",
+      "added": 1000,
+      "remaining": 0,
+      "error": null,
+      "details": {
+        "allowedCpus": "0"
+      }
+    },
+    {
+      "command": "taskset -c 0 node experiments/run.ts --run 2026-12-29-cases-1000 --step certify --minutes 8",
+      "startedAt": "2026-12-29T13:29:13.149Z",
+      "endedAt": "2026-12-29T13:29:24.545Z",
+      "added": 1000,
+      "remaining": 0,
+      "error": null,
+      "details": {
+        "allowedCpus": "0"
+      }
+    },
+    {
+      "command": "taskset -c 0 node experiments/run.ts --run 2026-12-29-cases-1000 --step time --minutes 8",
+      "startedAt": "2026-12-29T13:30:06.803Z",
+      "endedAt": "2026-12-29T13:32:01.238Z",
+      "added": 1000,
+      "remaining": 0,
+      "error": null,
+      "details": {
+        "allowedCpus": "0",
+        "repetition": 1,
+        "clock": {
+          "reads": 19144889,
+          "smallestStepMicroseconds": 0.04,
+          "medianStepMicroseconds": 0.05,
+          "largestStepMicroseconds": 2025.321,
+          "backwardSteps": 0
+        },
+        "peakResidentKiB": 183996
+      }
+    },
+    {
+      "command": "taskset -c 0 node experiments/run.ts --run 2026-12-29-cases-1000 --step time --minutes 8",
+      "startedAt": "2026-12-29T13:32:43.387Z",
+      "endedAt": "2026-12-29T13:34:34.872Z",
+      "added": 1000,
+      "remaining": 0,
+      "error": null,
+      "details": {
+        "allowedCpus": "0",
+        "repetition": 2,
+        "clock": {
+          "reads": 19575965,
+          "smallestStepMicroseconds": 0.04,
+          "medianStepMicroseconds": 0.05,
+          "largestStepMicroseconds": 1788.841,
+          "backwardSteps": 0
+        },
+        "peakResidentKiB": 180444
+      }
+    },
+    {
+      "command": "taskset -c 0 node experiments/run.ts --run 2026-12-29-cases-1000 --step time --minutes 8",
+      "startedAt": "2026-12-29T13:34:35.061Z",
+      "endedAt": "2026-12-29T13:36:27.820Z",
+      "added": 1000,
+      "remaining": 0,
+      "error": null,
+      "details": {
+        "allowedCpus": "0",
+        "repetition": 3,
+        "clock": {
+          "reads": 19425992,
+          "smallestStepMicroseconds": 0.04,
+          "medianStepMicroseconds": 0.05,
+          "largestStepMicroseconds": 1849.421,
+          "backwardSteps": 0
+        },
+        "peakResidentKiB": 189080
+      }
+    }
+  ]
+}

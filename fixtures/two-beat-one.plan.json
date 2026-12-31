@@ -1,0 +1,73 @@
+{
+  "format": "meridian-plan",
+  "schemaVersion": 1,
+  "plan": {
+    "id": "two-beat-one",
+    "revision": 0,
+    "now": 990,
+    "deadline": 1080,
+    "resources": [
+      {
+        "id": "r1",
+        "name": "Main stage",
+        "blocked": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Full product video",
+        "durationMinutes": 60,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": false,
+        "value": 10,
+        "assignment": null,
+        "status": "planned"
+      },
+      {
+        "id": "t2",
+        "title": "Live demo for judges",
+        "durationMinutes": 45,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": false,
+        "value": 8,
+        "assignment": null,
+        "status": "planned"
+      },
+      {
+        "id": "t3",
+        "title": "Team photo and poster",
+        "durationMinutes": 45,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": false,
+        "value": 8,
+        "assignment": null,
+        "status": "planned"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Reject commit messages that carry attribution trailers or tool mentions.
+# Installed by `npm run setup` (git config core.hooksPath scripts/hooks).
+exec node scripts/attribution-guard.mjs --message "$1"

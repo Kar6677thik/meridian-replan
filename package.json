@@ -1,0 +1,45 @@
+{
+  "name": "meridian-replan",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Repair a hackathon plan in its last 90 minutes, offline",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "setup": "npm ci && git config core.hooksPath scripts/hooks",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "guard": "node scripts/attribution-guard.mjs",
+    "lint": "biome check --error-on-warnings .",
+    "format": "biome check --write .",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.browser.json && tsc -p tsconfig.service-worker.json && tsc -p tsconfig.tests.json",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "test:browser": "playwright test",
+    "coverage:domain": "node --test --experimental-test-coverage --test-coverage-include=\"src/domain/**\" --test-coverage-lines=85 \"tests/domain/**/*.test.ts\"",
+    "coverage:application": "node --test --experimental-test-coverage --test-coverage-include=\"src/application/**\" --test-coverage-lines=85 \"tests/application/**/*.test.ts\"",
+    "coverage": "npm run coverage:domain && npm run coverage:application",
+    "bench": "node experiments/run.ts",
+    "report": "node analysis/report.ts",
+    "experiment:smoke": "node experiments/smoke.ts",
+    "oracle:setup": "uv sync --project oracle --frozen",
+    "oracle:check": "uv run --directory oracle --frozen ruff check . && uv run --directory oracle --frozen ruff format --check . && uv run --directory oracle --frozen mypy && uv run --directory oracle --frozen python -m unittest && node experiments/self-check.ts",
+    "check": "npm run guard && npm run lint && npm run typecheck && npm run test && npm run coverage && npm run report -- --check && npm run experiment:smoke && npm run build && npm run test:browser"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-harness/
+coverage/
+test-results/
+.env
+*.log
+.venv/
+__pycache__/
+.mypy_cache/
+.ruff_cache/

@@ -1,0 +1,6 @@
+Fix login | 25 | Maya
+Seed demo data | 15 | Arjun
+Polish results page | 30 | Maya | Fix login
+Record backup video | 20 | Lena | Seed demo data; Polish results page
+Write submission | 20 | Arjun | Seed demo data
+Rehearse pitch | 15 | Main stage | Record backup video

@@ -1,0 +1,211 @@
+{
+  "format": "meridian-plan",
+  "schemaVersion": 1,
+  "plan": {
+    "id": "running-late",
+    "revision": 1,
+    "now": 1000,
+    "deadline": 1095,
+    "resources": [
+      {
+        "id": "r1",
+        "name": "Maya",
+        "blocked": []
+      },
+      {
+        "id": "r2",
+        "name": "Arjun",
+        "blocked": []
+      },
+      {
+        "id": "r3",
+        "name": "Lena",
+        "blocked": []
+      },
+      {
+        "id": "r4",
+        "name": "Main stage",
+        "blocked": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t01",
+        "title": "Fix login",
+        "durationMinutes": 25,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 990,
+          "bundleId": "b1"
+        },
+        "status": "running"
+      },
+      {
+        "id": "t02",
+        "title": "Seed demo data",
+        "durationMinutes": 15,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r2"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 990,
+          "bundleId": "b1"
+        },
+        "status": "running"
+      },
+      {
+        "id": "t03",
+        "title": "Polish results page",
+        "durationMinutes": 30,
+        "predecessorIds": [
+          "t01"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 1015,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      },
+      {
+        "id": "t04",
+        "title": "Record backup video",
+        "durationMinutes": 20,
+        "predecessorIds": [
+          "t02",
+          "t03"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r3"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 1045,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      },
+      {
+        "id": "t05",
+        "title": "Write submission",
+        "durationMinutes": 20,
+        "predecessorIds": [
+          "t02"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r2"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 1005,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      },
+      {
+        "id": "t06",
+        "title": "Rehearse pitch",
+        "durationMinutes": 15,
+        "predecessorIds": [
+          "t04"
+        ],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r4"
+            ]
+          }
+        ],
+        "mandatory": true,
+        "value": null,
+        "assignment": {
+          "start": 1065,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      },
+      {
+        "id": "t07",
+        "title": "Print badges",
+        "durationMinutes": 20,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": false,
+        "value": 5,
+        "assignment": {
+          "start": 1045,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      },
+      {
+        "id": "t08",
+        "title": "Team photo",
+        "durationMinutes": 20,
+        "predecessorIds": [],
+        "bundles": [
+          {
+            "id": "b1",
+            "resourceIds": [
+              "r1"
+            ]
+          }
+        ],
+        "mandatory": false,
+        "value": 4,
+        "assignment": {
+          "start": 1065,
+          "bundleId": "b1"
+        },
+        "status": "planned"
+      }
+    ]
+  }
+}
